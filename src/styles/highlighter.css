@@ -1,0 +1,76 @@
+/* Web-Highlighter Styles */
+
+/* Base highlight wrapper */
+.web-highlight-wrap {
+  border-radius: 2px;
+  transition: all 0.2s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+/* Color-specific highlight styles */
+.highlight-yellow {
+  background-color: rgba(255, 235, 59, 0.3);
+}
+
+.highlight-green {
+  background-color: rgba(139, 195, 74, 0.3);
+}
+
+.highlight-blue {
+  background-color: rgba(144, 202, 249, 0.3);
+}
+
+.highlight-pink {
+  background-color: rgba(244, 143, 177, 0.3);
+}
+
+.highlight-purple {
+  background-color: rgba(206, 147, 216, 0.3);
+}
+
+/* Hover effect for highlights */
+.web-highlight-wrap:hover {
+  opacity: 0.8;
+}
+
+/* Focus style for accessibility */
+.web-highlight-wrap:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .web-highlight-wrap {
+    border-width: 2px;
+    border-style: solid;
+  }
+  
+  .highlight-yellow {
+    border-color: #f9a825;
+  }
+  
+  .highlight-green {
+    border-color: #558b2f;
+  }
+  
+  .highlight-blue {
+    border-color: #1976d2;
+  }
+  
+  .highlight-pink {
+    border-color: #c2185b;
+  }
+  
+  .highlight-purple {
+    border-color: #7b1fa2;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .web-highlight-wrap {
+    transition: none;
+  }
+}
